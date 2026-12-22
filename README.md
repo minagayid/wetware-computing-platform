@@ -1,5 +1,7 @@
 # Wetware Computing Platform
 
+[Read the safety limits](#safety-boundary) · [Run the simulation](#run-locally) · [Review reproducibility](#model-and-reproducibility)
+
 An offline, simulation-first research platform for studying computation inspired
 by neural tissue. It provides a deterministic leaky integrate-and-fire reservoir,
 bounded plasticity, read-only recorded-data ingestion, fail-closed simulated
