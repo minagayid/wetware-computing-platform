@@ -7,6 +7,18 @@ by neural tissue. It provides a deterministic leaky integrate-and-fire reservoir
 bounded plasticity, read-only recorded-data ingestion, fail-closed simulated
 protocol guardrails, reproducible snapshots, manifests, and metrics.
 
+## Check software reproducibility
+
+```mermaid
+flowchart LR
+    A["Fixed seed"] --> B["Digital simulation"] --> C["Model digest"]
+    B --> D["Summary metrics"]
+    style A fill:#16324f,stroke:#16324f,color:#fff
+    style C fill:#d1fae5,stroke:#0f766e,color:#134e4a
+```
+
+Run the offline demo below twice with the same seed and step count. Compare the model digest and summary metrics in both JSON outputs. Matching values show repeatability for this software configuration only.
+
 ## Safety boundary
 
 This repository is software-only. It cannot connect to, stimulate, culture,
