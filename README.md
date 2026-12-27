@@ -7,6 +7,10 @@ by neural tissue. It provides a deterministic leaky integrate-and-fire reservoir
 bounded plasticity, read-only recorded-data ingestion, fail-closed simulated
 protocol guardrails, reproducible snapshots, manifests, and metrics.
 
+![Wetware Computing quick reference showing how to check repeatability](docs/previews/quick-reference.jpg)
+
+*Quick reference · Save [the interactive guide](docs/previews/guide.html) and open it locally to copy the example. Follow the setup steps below first.*
+
 ## Check software reproducibility
 
 ```mermaid
